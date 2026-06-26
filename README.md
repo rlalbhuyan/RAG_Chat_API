@@ -18,7 +18,7 @@ Start the main application by executing command **c:\an_tut\RAG\RAG_Chat_API>pyt
 The URL and respective output are below:
 
 http://localhost:8800/actions - below are various URLs can be trggered.
-{
+<p align="left">{
   "URI to Access": [
     {
       "Serial": "1",
@@ -57,10 +57,10 @@ http://localhost:8800/actions - below are various URLs can be trggered.
       "Method": "Post"
     }
   ]
-}
+}</p>
 
 http://localhost:8800/questions?question=why%20join%20the%20open%20group  - empty response
-{
+<p align="left">{
   "Response": {
     "ids": [
       []
@@ -83,10 +83,10 @@ http://localhost:8800/questions?question=why%20join%20the%20open%20group  - empt
       []
     ]
   }
-}
+}</p>
 
 http://localhost:8800/questions?question=what%20is%20risk%20management - empty response
-{
+<p align="left">{
   "Response": {
     "ids": [
       []
@@ -109,21 +109,21 @@ http://localhost:8800/questions?question=what%20is%20risk%20management - empty r
       []
     ]
   }
-}
+}</p>
 
 http://localhost:8800/ListSource
-{
+<p align="left">{
   "Response": []
-}
+}</p>
 Execute below URL sequentially for adding sources:
-http://localhost:8800/AddSource?source=https://enos.itcollege.ee/~jpoial/allalaadimised/reading/Java-Interview-Questions.pdf
-http://localhost:8800/AddSource?source=https://github.com/selva86/datasets/blob/master/sample.txt
-http://localhost:8800/AddSource?source=C:\ranjan\togaf1\White Paper 1.pdf
-http://localhost:8800/AddSource?source=C:\ant_tut\RAG\RAG_Chat_API\Foundation.pdf
-http://localhost:8800/AddSource?source=C:\ant_tut\RAG\RAG_Chat_API\nvda_news_1.txt
+<p align="left">http://localhost:8800/AddSource?source=https://enos.itcollege.ee/~jpoial/allalaadimised/reading/Java-Interview-Questions.pdf</p>
+<p align="left">http://localhost:8800/AddSource?source=https://github.com/selva86/datasets/blob/master/sample.txt</p>
+<p align="left">http://localhost:8800/AddSource?source=C:\ranjan\togaf1\White Paper 1.pdf</p>
+<p align="left">http://localhost:8800/AddSource?source=C:\ant_tut\RAG\RAG_Chat_API\Foundation.pdf</p>
+<p align="left">http://localhost:8800/AddSource?source=C:\ant_tut\RAG\RAG_Chat_API\nvda_news_1.txt</p>
 
 http://localhost:8800/loadOnMemory  --all the above sources are added in the repository. Those links are permanently stored as data.json at local environment.
-{
+<p align="left">{
   "RAG Source Details": [
     {
       "id": 1,
@@ -156,20 +156,19 @@ http://localhost:8800/loadOnMemory  --all the above sources are added in the rep
       "link": "C:\\ant_tut\\RAG\\RAG_Chat_API\\nvda_news_1.txt"
     }
   ]
-}
+}</p>
 
 In case you want to remove any source, please execute the below URL for removing any source.
-http://localhost:8800/RemoveSource?sourceId=2
+<p align="left">http://localhost:8800/RemoveSource?sourceId=2</p>
 
 Execute the below URL for loading the sources on memory by chunking, embeddings, converting to Vector and storing on Chroma DB
 
-http://localhost:8800/loadMemory -- all the resources will be loaded on Chroma DB for searching
+<p align="left">http://localhost:8800/loadMemory -- all the resources will be loaded on Chroma DB for searching
+</p>
+<p align="left">Search the initial question with below URL and this time, you will have responses:</p>
 
-Search the initial question with below URL and this time, you will have responses:
-
-http://localhost:8800/questions?question=why%20join%20the%20open%20group
-
-{
+<p align="left">http://localhost:8800/questions?question=why%20join%20the%20open%20group</p>
+<p align="left">{
   "Response": {
     "ids": [
       [
@@ -214,10 +213,10 @@ http://localhost:8800/questions?question=why%20join%20the%20open%20group
       [0.941297113895416]
     ]
   }
-}
+}</p>
 
-http://localhost:8800/questions?question=what%20is%20risk%20management
-
+<p align="left">http://localhost:8800/questions?question=what%20is%20risk%20management</p>
+<p align="left">
 {
   "Response": {
     "ids": [
@@ -267,4 +266,6 @@ http://localhost:8800/questions?question=what%20is%20risk%20management
     ]
   }
 }
+</p>
+</
 
